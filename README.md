@@ -12,3 +12,4 @@ vl
 max
 ENGLI
 intern
+SOFTWARE DEVELOPERE
